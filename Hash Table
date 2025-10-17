@@ -1,0 +1,2 @@
+marks = {"Surabi": 95, "Alice": 85, "Bob": 90}
+print(marks["Surabi"])   # O(1) access
